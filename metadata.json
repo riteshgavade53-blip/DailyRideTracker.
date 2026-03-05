@@ -1,0 +1,5 @@
+{
+  "name": "Ride Tracker",
+  "description": "Offline animated ride tracker for daily commutes.",
+  "requestFramePermissions": []
+}
